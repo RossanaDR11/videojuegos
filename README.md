@@ -59,18 +59,7 @@ jupyter notebook
 - `04_analisis_estadistico (1).ipynb`
 - `05_visualizaciones_avanzadas (1).ipynb`
 
-Consejos
--------
-- Revisar las celdas de instalación/import antes de ejecutar para ajustarlas a tu entorno.
-- Si los notebooks contienen rutas relativas, asegúrate de ejecutar desde la raíz `videojuegos/`.
-- Para reproducibilidad, considera añadir un `requirements.txt` con las versiones exactas usadas.
 
-Próximos pasos sugeridos
------------------------
-- Añadir un `requirements.txt` y/o `environment.yml` para reproducir el entorno.
-- Incluir resultados clave (imágenes) en este README si quieres compartir conclusiones rápidas.
 
-Contacto
--------
-Si quieres que adapte el README (inglés, formato largo, badges, o añadir `requirements.txt`), dime y lo añado.
+
 
