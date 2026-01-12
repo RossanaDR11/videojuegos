@@ -1,5 +1,12 @@
 # Proyecto: Análisis de ventas de videojuegos
 
+Visualización resumen
+---------------------
+La siguiente figura muestra las ventas globales agregadas por género (Top 10). Generé la imagen automáticamente desde `vgsales.csv` y la guardé en la carpeta `images`.
+
+![Ventas por género](images/top_genres.png)
+podrias hacerme un read # Proyecto: Análisis de ventas de videojuegos
+
 Resumen
 -------
 Este repositorio contiene un análisis exploratorio y procesamiento de datos sobre ventas de videojuegos, utilizando el archivo de datos `vgsales.csv` y una serie de notebooks Jupyter que guían el flujo de trabajo desde la carga de datos hasta visualizaciones avanzadas.
